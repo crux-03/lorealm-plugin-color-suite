@@ -1,6 +1,6 @@
 [package]
 name = "color_suite"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2024"
 license = "MIT"
 publish = false
@@ -9,6 +9,6 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-lorealm-plugin = "0.1.0"
+lorealm-plugin = "0.2.0"
 rand = "0.10.3"
 serde = { version = "1.0.229", features = ["derive", "serde_derive"] }

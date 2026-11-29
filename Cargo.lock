@@ -33,7 +33,7 @@ dependencies = [
 
 [[package]]
 name = "color_suite"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "lorealm-plugin",
  "rand",
@@ -132,9 +132,9 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "lorealm-plugin"
-version = "0.1.0"
+version = "0.2.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "37ef096e9123b7fb34c70a2d73ec0bc1b07cdf2e913d196e3e95870dc4499ad3"
+checksum = "ff11d04aa3fdfecde360ff2a5f804808e3550f80782c9113e11cee47cb3e736f"
 dependencies = [
  "serde",
  "serde_json",
