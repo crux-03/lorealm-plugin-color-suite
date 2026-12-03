@@ -4,7 +4,7 @@ handle = "color_suite"
 description = "Simple color-based conversion, picking, and operations."
 tags = ["example", "utility", "colors", "weaver"]
 author = "crux"
-version = "0.2.0"
+version = "0.2.1"
 # The plugin API this is built for, which is the version of `lorealm-plugin` in
 # Cargo.toml. A server only runs plugins built for its own.
 api = "0.3.0"
